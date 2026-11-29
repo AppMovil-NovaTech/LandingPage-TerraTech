@@ -33,6 +33,8 @@ const i18n = (() => {
   document.querySelectorAll("[data-lang]").forEach(button => {
     button.setAttribute("aria-pressed", String(button.dataset.lang === language));
   });
+  const termsPdfUrl = t("terms.pdfUrl");
+  if (termsPdfUrl) document.querySelectorAll("[data-terms-pdf]").forEach(link => { link.setAttribute("href", termsPdfUrl); });
   const whatsappMessage = t("whatsapp.message");
   if (whatsappMessage) document.querySelectorAll('a[href^="https://wa.me/"]').forEach(link => {
     const url = new URL(link.href);
