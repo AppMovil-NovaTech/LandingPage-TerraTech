@@ -130,7 +130,7 @@ document.querySelectorAll("[data-video-facade]").forEach(facade => {
   trigger.addEventListener("click", () => {
     const iframe = document.createElement("iframe");
     iframe.src = `https://www.youtube.com/embed/${encodedId}?autoplay=1&rel=0`;
-    iframe.title = trigger.getAttribute("aria-label") || "Video de presentación de TerraTech";
+    iframe.title = trigger.getAttribute("aria-label") || "TerraTech presentation video";
     iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
     iframe.referrerPolicy = "strict-origin-when-cross-origin";
     iframe.allowFullscreen = true;
