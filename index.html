@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0f3523">
-  <title>TerraTech | Monitorea tu parcela con datos del suelo</title>
-  <meta name="description" content="Consulta la humedad, la temperatura y los nutrientes del suelo de tus parcelas, delimítalas en el mapa, revisa su histórico y accede sin conexión con TerraTech.">
-  <meta property="og:title" content="TerraTech | Monitorea tu parcela con datos del suelo">
-  <meta property="og:description" content="Consulta la humedad, la temperatura y los nutrientes del suelo de tus parcelas, delimítalas en el mapa, revisa su histórico y accede sin conexión con TerraTech.">
+  <title>TerraTech | Monitor your plot with soil data</title>
+  <meta name="description" content="Check soil moisture, temperature and nutrients for your plots, map their boundaries, review moisture history and access saved data offline with TerraTech.">
+  <meta property="og:title" content="TerraTech | Monitor your plot with soil data">
+  <meta property="og:description" content="Check soil moisture, temperature and nutrients for your plots, map their boundaries, review moisture history and access saved data offline with TerraTech.">
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="es_PE">
+  <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://appmovil-novatech.github.io/LandingPage-TerraTech/">
   <meta property="og:image" content="https://appmovil-novatech.github.io/LandingPage-TerraTech/public/images/share.jpg">
   <meta property="og:image:width" content="1200">
@@ -19,11 +19,11 @@
   <link rel="preload" href="public/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="public/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="public/css/styles.css?v=2">
-  <script src="public/js/i18n.js?v=2" defer></script>
-  <script src="public/js/main.js?v=2" defer></script>
+  <script src="public/js/i18n.js?v=3" defer></script>
+  <script src="public/js/main.js?v=3" defer></script>
 </head>
 <body>
-<a class="skip-link" href="#main" data-i18n="skip">Ir al contenido</a>
+<a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
 <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
   <symbol id="icon-leaf" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" d="M28 3C12 3 4 10 5 20c.3 3 2 5 4 6 3-9 8-13 14-17-6 6-10 12-12 19 12 1 18-9 17-25Z"/><path d="M4 30c3-7 7-13 15-19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
   <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
@@ -34,21 +34,21 @@
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="#inicio" aria-label="TerraTech"><svg class="brand-mark" aria-hidden="true" focusable="false"><use href="#icon-leaf"></use></svg><span>TerraTech</span></a>
-    <nav class="main-nav" id="main-nav" aria-label="Navegación principal" data-i18n-aria-label="nav.label">
-      <a href="#sensores" data-nav-link data-i18n="nav.sensors">Sensores</a>
-      <a href="#como-funciona" data-nav-link data-i18n="nav.how">Cómo funciona</a>
-      <a href="#funciones" data-nav-link data-i18n="nav.features">Funciones</a>
-      <a href="#equipo" data-nav-link data-i18n="nav.team">Equipo</a>
-      <a href="#preguntas" data-nav-link data-i18n="nav.faq">Preguntas</a>
-      <a class="button button-primary mobile-nav-cta" href="#producto" data-i18n="cta.video">Ver video</a>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation" data-i18n-aria-label="nav.label">
+      <a href="#sensores" data-nav-link data-i18n="nav.sensors">Sensors</a>
+      <a href="#como-funciona" data-nav-link data-i18n="nav.how">How it works</a>
+      <a href="#funciones" data-nav-link data-i18n="nav.features">Features</a>
+      <a href="#equipo" data-nav-link data-i18n="nav.team">Team</a>
+      <a href="#preguntas" data-nav-link data-i18n="nav.faq">FAQ</a>
+      <a class="button button-primary mobile-nav-cta" href="#producto" data-i18n="cta.video">Watch video</a>
     </nav>
     <div class="header-actions">
-      <div class="language-switch" role="group" aria-label="Seleccionar idioma" data-i18n-aria-label="lang.label">
-        <button type="button" data-lang="es" aria-pressed="true" aria-label="Español" data-i18n-aria-label="lang.es">ES</button>
-        <button type="button" data-lang="en" aria-pressed="false" aria-label="Inglés" data-i18n-aria-label="lang.en">EN</button>
+      <div class="language-switch" role="group" aria-label="Choose language" data-i18n-aria-label="lang.label">
+        <button type="button" data-lang="es" aria-pressed="false" aria-label="Spanish" data-i18n-aria-label="lang.es">ES</button>
+        <button type="button" data-lang="en" aria-pressed="true" aria-label="English" data-i18n-aria-label="lang.en">EN</button>
       </div>
-      <a class="button button-primary header-cta" href="#producto" data-i18n="cta.video">Ver video</a>
-      <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Abrir menú" data-i18n-aria-label="nav.menuOpen"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-menu"></use></svg></button>
+      <a class="button button-primary header-cta" href="#producto" data-i18n="cta.video">Watch video</a>
+      <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu" data-i18n-aria-label="nav.menuOpen"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-menu"></use></svg></button>
     </div>
   </div>
 </header>
@@ -57,26 +57,26 @@
     <div class="hero-panel">
       <figure class="hero-field">
         <div class="hero-cover hero-map">
-          <img src="public/images/parcels-1600.webp" srcset="public/images/parcels-800.webp 800w, public/images/parcels-1600.webp 1600w" sizes="(max-width: 860px) 110vw, 100vw" alt="Vista aérea de parcelas de cultivo verdes, amarillas y de tierra recién trabajada, separadas por un camino" data-i18n-alt="hero.photoAlt" width="1600" height="1211" fetchpriority="high">
+          <img src="public/images/parcels-1600.webp" srcset="public/images/parcels-800.webp 800w, public/images/parcels-1600.webp 1600w" sizes="(max-width: 860px) 110vw, 100vw" alt="Aerial view of green, yellow and freshly tilled farm plots separated by a road" data-i18n-alt="hero.photoAlt" width="1600" height="1211" fetchpriority="high">
           <svg class="plot-outlines" viewBox="0 0 1600 1211" aria-hidden="true" focusable="false">
             <polygon pathLength="100" points="1215,4 1572,4 1580,70 1245,535 1182,622 907,478"/>
             <polygon pathLength="100" points="1596,74 1596,686 1214,686 1202,642 1264,548"/>
             <polygon pathLength="100" points="1212,710 1596,710 1596,1146 1142,1146 1162,985"/>
           </svg>
         </div>
-        <ul class="hero-cover readings" aria-label="Lecturas de ejemplo de una parcela" data-i18n-aria-label="hero.readingsLabel">
-          <li class="reading reading-moisture"><span class="reading-label" data-i18n="soil.moisture">Humedad</span><strong>52.3 %</strong></li>
-          <li class="reading reading-temperature"><span class="reading-label" data-i18n="soil.temperature">Temperatura</span><strong>25.6 °C</strong></li>
-          <li class="reading reading-nitrogen"><span class="reading-label" data-i18n="reading.nitrogen">Nitrógeno</span><strong>35.0 ppm</strong></li>
+        <ul class="hero-cover readings" aria-label="Sample readings from a plot" data-i18n-aria-label="hero.readingsLabel">
+          <li class="reading reading-moisture"><span class="reading-label" data-i18n="soil.moisture">Moisture</span><strong>52.3 %</strong></li>
+          <li class="reading reading-temperature"><span class="reading-label" data-i18n="soil.temperature">Temperature</span><strong>25.6 °C</strong></li>
+          <li class="reading reading-nitrogen"><span class="reading-label" data-i18n="reading.nitrogen">Nitrogen</span><strong>35.0 ppm</strong></li>
         </ul>
-        <figcaption class="readings-note" data-i18n="hero.readingsNote">Lecturas de ejemplo.</figcaption>
+        <figcaption class="readings-note" data-i18n="hero.readingsNote">Sample readings.</figcaption>
       </figure>
       <div class="hero-copy">
-        <h1 data-i18n="hero.title" id="hero-title">Monitorea tu parcela con datos del suelo.</h1>
-        <p data-i18n="hero.description" class="hero-description">Gestiona tus parcelas y sensores, consulta humedad, temperatura y nutrientes, y revisa el histórico de humedad desde la app Android.</p>
+        <h1 data-i18n="hero.title" id="hero-title">Monitor your plot with soil data.</h1>
+        <p data-i18n="hero.description" class="hero-description">Manage your plots and sensors, check moisture, temperature and nutrients, and review moisture history in the Android app.</p>
         <div class="hero-actions">
-          <a class="button button-accent" href="#funciones" data-i18n="cta.features">Ver funciones</a>
-          <a class="button button-ghost" href="#producto" data-i18n="cta.video">Ver video</a>
+          <a class="button button-accent" href="#funciones" data-i18n="cta.features">See features</a>
+          <a class="button button-ghost" href="#producto" data-i18n="cta.video">Watch video</a>
         </div>
       </div>
     </div>
@@ -85,13 +85,13 @@
   <section class="section sensors" id="sensores" aria-labelledby="sensor-title">
     <div class="container">
       <div class="section-intro">
-        <h2 id="sensor-title" data-i18n="sensors.title">Lo que el sensor mide en tu suelo</h2>
-        <p data-i18n="sensors.description">Conoce las mediciones que te ayudan a entender el estado del suelo de tu parcela.</p>
+        <h2 id="sensor-title" data-i18n="sensors.title">What the sensor measures in your soil</h2>
+        <p data-i18n="sensors.description">Discover the measurements that help you understand the soil conditions of your plot.</p>
       </div>
       <ul class="measures">
-        <li class="measure"><p class="measure-unit" aria-hidden="true">%</p><h3 data-i18n="soil.moisture">Humedad</h3><p data-i18n="sensor.moistureText">Sigue el nivel de agua del suelo y su evolución de 7 o 30 días para decidir cuándo regar, con la hora de la última lectura del sensor.</p></li>
-        <li class="measure"><p class="measure-unit" aria-hidden="true">°C</p><h3 data-i18n="soil.temperature">Temperatura</h3><p data-i18n="sensor.temperatureText">Revisa la temperatura del suelo en grados Celsius junto con su hora de actualización para acompañar el seguimiento diario de tu cultivo.</p></li>
-        <li class="measure"><p class="measure-unit" aria-hidden="true">ppm</p><h3 data-i18n="soil.nutrients">Nutrientes</h3><p data-i18n="sensor.nutrientsText">Mide nitrógeno, fósforo y potasio en ppm para orientar la fertilización de tu parcela según los nutrientes disponibles del suelo.</p></li>
+        <li class="measure"><p class="measure-unit" aria-hidden="true">%</p><h3 data-i18n="soil.moisture">Moisture</h3><p data-i18n="sensor.moistureText">Track soil water levels and their 7- or 30-day history to decide when to irrigate, along with the timestamp of the latest sensor reading.</p></li>
+        <li class="measure"><p class="measure-unit" aria-hidden="true">°C</p><h3 data-i18n="soil.temperature">Temperature</h3><p data-i18n="sensor.temperatureText">Monitor soil temperature in degrees Celsius alongside its update timestamp to support day-to-day crop tracking.</p></li>
+        <li class="measure"><p class="measure-unit" aria-hidden="true">ppm</p><h3 data-i18n="soil.nutrients">Nutrients</h3><p data-i18n="sensor.nutrientsText">Measure nitrogen, phosphorus and potassium levels in ppm to guide plot fertilization based on available soil nutrients.</p></li>
       </ul>
     </div>
   </section>
@@ -99,13 +99,13 @@
   <section class="section how" id="como-funciona" aria-labelledby="how-title">
     <div class="container">
       <div class="section-intro">
-        <h2 id="how-title" data-i18n="how.title">Empieza en tres pasos</h2>
-        <p data-i18n="how.description">TerraTech conecta la información de tus sensores con una app Android.</p>
+        <h2 id="how-title" data-i18n="how.title">Get started in three steps</h2>
+        <p data-i18n="how.description">TerraTech connects information from your sensors to an Android app.</p>
       </div>
       <ol class="steps">
-        <li><h3 data-i18n="how.step1Title">Crea tu cuenta y tu parcela</h3><p data-i18n="how.step1Text">En la app Android, regístrate, completa los datos de tu terreno y ubica tu parcela en el mapa.</p></li>
-        <li><h3 data-i18n="how.step2Title">Asocia tu sensor</h3><p data-i18n="how.step2Text">Vincula el sensor asignado a la parcela con su código para empezar a ver sus mediciones.</p></li>
-        <li><h3 data-i18n="how.step3Title">Consulta tu suelo</h3><p data-i18n="how.step3Text">Revisa los indicadores de cada sensor y su histórico de humedad en tu parcela, también sin conexión.</p></li>
+        <li><h3 data-i18n="how.step1Title">Create your account and your plot</h3><p data-i18n="how.step1Text">In the Android app, sign up, enter your land details and locate your plot on the map.</p></li>
+        <li><h3 data-i18n="how.step2Title">Link your sensor</h3><p data-i18n="how.step2Text">Link the sensor assigned to the plot using its code to start seeing its readings.</p></li>
+        <li><h3 data-i18n="how.step3Title">Check your soil</h3><p data-i18n="how.step3Text">Review each sensor's indicators and moisture history on your plot, even offline.</p></li>
       </ol>
     </div>
   </section>
@@ -113,91 +113,91 @@
   <section class="section features" id="funciones" aria-labelledby="features-title">
     <div class="container">
       <div class="section-intro">
-        <h2 id="features-title" data-i18n="features.title">Lo que haces con la app</h2>
+        <h2 id="features-title" data-i18n="features.title">What you do with the app</h2>
       </div>
       <article class="feature-block">
         <div class="feature-copy">
-          <h3 class="feature-title" data-i18n="features.block1Title">Conoce tu suelo</h3>
-          <p class="feature-lead" data-i18n="features.block1Text">Mira cómo está tu parcela hoy y cómo ha cambiado.</p>
+          <h3 class="feature-title" data-i18n="features.block1Title">Know your soil</h3>
+          <p class="feature-lead" data-i18n="features.block1Text">See how your plot is doing today and how it has changed.</p>
           <dl class="feature-points">
-            <div><dt data-i18n="benefit.indicatorsTitle">Indicadores del suelo</dt><dd data-i18n="benefit.indicatorsText">Consulta las últimas mediciones de humedad, temperatura y nutrientes, con su fecha y un aviso cuando la lectura tiene más de 30 minutos.</dd></div>
-            <div><dt data-i18n="benefit.historyTitle">Historial de mediciones</dt><dd data-i18n="benefit.historyText">Revisa la humedad de los últimos 7 o 30 días y el detalle de cada lectura.</dd></div>
+            <div><dt data-i18n="benefit.indicatorsTitle">Soil indicators</dt><dd data-i18n="benefit.indicatorsText">View the latest moisture, temperature and nutrient readings, with their date and a notice when a reading is more than 30 minutes old.</dd></div>
+            <div><dt data-i18n="benefit.historyTitle">Measurement history</dt><dd data-i18n="benefit.historyText">Review moisture from the last 7 or 30 days and the details of each reading.</dd></div>
           </dl>
         </div>
         <div class="feature-visual">
-          <div class="screen-tabs" role="tablist" aria-label="Vistas de indicadores e histórico" data-i18n-aria-label="tabs.block1Label" data-screen-tabs>
-            <button type="button" role="tab" id="tab-indicators" aria-selected="true" aria-controls="panel-indicators" data-i18n="tabs.indicators">Indicadores</button>
-            <button type="button" role="tab" id="tab-history" aria-selected="false" aria-controls="panel-history" tabindex="-1" data-i18n="tabs.history">Histórico</button>
+          <div class="screen-tabs" role="tablist" aria-label="Indicators and history views" data-i18n-aria-label="tabs.block1Label" data-screen-tabs>
+            <button type="button" role="tab" id="tab-indicators" aria-selected="true" aria-controls="panel-indicators" data-i18n="tabs.indicators">Indicators</button>
+            <button type="button" role="tab" id="tab-history" aria-selected="false" aria-controls="panel-history" tabindex="-1" data-i18n="tabs.history">History</button>
           </div>
           <div class="phone-frame">
             <div id="panel-indicators" role="tabpanel" aria-labelledby="tab-indicators">
-              <img src="public/images/screens/indicators.webp?v=2" alt="Captura de la app Android con la humedad del suelo en 52.3 %, temperatura de 25.6 °C, nitrógeno, fósforo y potasio" data-i18n-alt="screen.indicatorsAlt" width="1080" height="2400" loading="lazy">
+              <img src="public/images/screens/indicators.webp?v=2" alt="Android app screenshot showing 52.3 % soil moisture, 25.6 °C soil temperature, nitrogen, phosphorus and potassium" data-i18n-alt="screen.indicatorsAlt" width="1080" height="2400" loading="lazy">
             </div>
             <div id="panel-history" role="tabpanel" aria-labelledby="tab-history" hidden>
-              <img src="public/images/screens/history.webp?v=2" alt="Captura de la app Android con el histórico de humedad de 30 días y 720 lecturas de un sensor" data-i18n-alt="screen.historyAlt" width="1080" height="2400" loading="lazy">
+              <img src="public/images/screens/history.webp?v=2" alt="Android app screenshot showing 30-day moisture history with 720 sensor readings" data-i18n-alt="screen.historyAlt" width="1080" height="2400" loading="lazy">
             </div>
           </div>
           <dl class="feature-readouts">
-            <div><dt data-i18n="chip.readings">Lecturas en 30 días</dt><dd>720</dd></div>
-            <div><dt data-i18n="chip.moisture30d">Referencia mínima</dt><dd>30.0 %</dd></div>
+            <div><dt data-i18n="chip.readings">30-day readings</dt><dd>720</dd></div>
+            <div><dt data-i18n="chip.moisture30d">Minimum reference</dt><dd>30.0 %</dd></div>
           </dl>
         </div>
       </article>
       <article class="feature-block feature-block-flip">
         <div class="feature-copy">
-          <h3 class="feature-title" data-i18n="features.block2Title">Dibuja tu parcela</h3>
-          <p class="feature-lead" data-i18n="features.block2Text">Tu terreno en el mapa, con su forma y su tamaño.</p>
+          <h3 class="feature-title" data-i18n="features.block2Title">Draw your plot</h3>
+          <p class="feature-lead" data-i18n="features.block2Text">Your land on the map, with its shape and size.</p>
           <dl class="feature-points">
-            <div><dt data-i18n="benefit.mapTitle">Contorno de la parcela en el mapa</dt><dd data-i18n="benefit.mapText">Ubica tu localidad, dibuja los vértices de tu terreno sobre el mapa (mínimo 3 puntos) y calcula el área estimada en hectáreas con opción de deshacer o limpiar.</dd></div>
+            <div><dt data-i18n="benefit.mapTitle">Plot outline on the map</dt><dd data-i18n="benefit.mapText">Locate your area, tap the corners of your plot on the map (at least 3 points) and calculate estimated hectares with undo and clear options.</dd></div>
           </dl>
         </div>
         <div class="feature-visual">
           <div class="phone-frame">
-            <img src="public/images/screens/map-polygon.webp?v=2" alt="Captura de la app Android dibujando el contorno de una parcela de 10.4253 hectáreas con 4 puntos sobre el mapa" data-i18n-alt="screen.mapAlt" width="1080" height="2280" loading="lazy">
+            <img src="public/images/screens/map-polygon.webp?v=2" alt="Android app screenshot drawing a 10.4253-hectare field boundary with 4 points on the map" data-i18n-alt="screen.mapAlt" width="1080" height="2280" loading="lazy">
           </div>
           <dl class="feature-readouts">
-            <div><dt data-i18n="chip.area">Área trazada</dt><dd>10.4253 ha</dd></div>
-            <div><dt data-i18n="chip.points">Vértices</dt><dd>4</dd></div>
+            <div><dt data-i18n="chip.area">Mapped area</dt><dd>10.4253 ha</dd></div>
+            <div><dt data-i18n="chip.points">Points</dt><dd>4</dd></div>
           </dl>
         </div>
       </article>
       <article class="feature-block">
         <div class="feature-copy">
-          <h3 class="feature-title" data-i18n="features.block3Title">Consulta tus datos sin conexión</h3>
-          <p class="feature-lead" data-i18n="features.block3Text">Lleva tus parcelas descargadas al campo, aunque no tengas señal móvil.</p>
+          <h3 class="feature-title" data-i18n="features.block3Title">Check your data offline</h3>
+          <p class="feature-lead" data-i18n="features.block3Text">Take your downloaded plots into the field, even without mobile signal.</p>
           <dl class="feature-points">
-            <div><dt data-i18n="benefit.offlineTitle">Lecturas guardadas con fecha</dt><dd data-i18n="benefit.offlineText">Revisa en tu inicio las parcelas, sensores y mediciones ya descargadas, con un aviso claro de modo sin conexión y su fecha de actualización.</dd></div>
+            <div><dt data-i18n="benefit.offlineTitle">Timestamped saved readings</dt><dd data-i18n="benefit.offlineText">View your downloaded plots, sensors and measurements on your home screen, with a clear offline banner and update timestamp.</dd></div>
           </dl>
         </div>
         <div class="feature-visual">
           <div class="phone-frame">
-            <img src="public/images/screens/offline.webp?v=2" alt="Captura de la app Android en modo sin conexión mostrando el aviso superior y 52.3 % de humedad guardada en Parcela Norte" data-i18n-alt="screen.offlineAlt" width="1080" height="2400" loading="lazy">
+            <img src="public/images/screens/offline.webp?v=2" alt="Android app screenshot in offline mode showing the top banner and 52.3 % saved soil moisture for Parcela Norte" data-i18n-alt="screen.offlineAlt" width="1080" height="2400" loading="lazy">
           </div>
           <dl class="feature-readouts">
-            <div><dt data-i18n="chip.offline">Humedad guardada</dt><dd>52.3 %</dd></div>
-            <div><dt data-i18n="chip.offlineAge">Aviso de lectura</dt><dd>&gt; 30 min</dd></div>
+            <div><dt data-i18n="chip.offline">Saved moisture</dt><dd>52.3 %</dd></div>
+            <div><dt data-i18n="chip.offlineAge">Reading notice</dt><dd>&gt; 30 min</dd></div>
           </dl>
         </div>
       </article>
-      <p class="gallery-source" data-i18n="gallery.original">Capturas de la app Android (interfaz en inglés).</p>
+      <p class="gallery-source" data-i18n="gallery.original">Screenshots of the Android app.</p>
     </div>
   </section>
 
   <section class="section product" id="producto" aria-labelledby="product-title">
     <div class="container product-layout">
       <div class="product-copy">
-        <h2 id="product-title" data-i18n="product.title">Sobre el producto</h2>
-        <p class="product-lead" data-i18n="product.description">Mira en este video cómo funciona TerraTech para gestionar parcelas, delimitar terrenos en el mapa, consultar sensores del suelo, revisar el histórico de humedad y acceder a tus datos sin conexión.</p>
-        <p class="product-link"><a href="https://www.youtube.com/watch?v=fQqUtdN2Ubk" target="_blank" rel="noopener noreferrer" data-video-external data-i18n="product.externalLink">Abrir video en YouTube</a></p>
+        <h2 id="product-title" data-i18n="product.title">About the product</h2>
+        <p class="product-lead" data-i18n="product.description">Watch this video to see how TerraTech works for managing plots, mapping boundaries, checking soil sensors, reviewing moisture history and accessing your data offline.</p>
+        <p class="product-link"><a href="https://www.youtube.com/watch?v=fQqUtdN2Ubk" target="_blank" rel="noopener noreferrer" data-video-external data-i18n="product.externalLink">Open video on YouTube</a></p>
       </div>
       <div class="product-media">
         <!-- Reemplaza el enlace en data-video-src para actualizar el video de presentación. -->
         <div class="video-facade" data-video-facade data-video-src="https://www.youtube.com/embed/fQqUtdN2Ubk">
-          <button class="video-trigger" type="button" aria-label="Reproducir video de presentación de TerraTech" data-i18n-aria-label="product.playAria">
+          <button class="video-trigger" type="button" aria-label="Play TerraTech product video" data-i18n-aria-label="product.playAria">
             <img src="public/images/parcels-1600.webp" srcset="public/images/parcels-800.webp 800w, public/images/parcels-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 55vw" alt="" width="1600" height="1211" loading="lazy">
             <span class="video-overlay">
               <span class="video-play" aria-hidden="true"><svg class="icon" focusable="false"><use href="#icon-play"></use></svg></span>
-              <span class="video-label" data-i18n="product.playLabel">Reproducir video</span>
+              <span class="video-label" data-i18n="product.playLabel">Play video</span>
             </span>
           </button>
         </div>
@@ -208,70 +208,70 @@
   <section class="section team" id="equipo" aria-labelledby="team-title">
     <div class="container">
       <div class="section-intro">
-        <h2 id="team-title" data-i18n="team.title">Equipo NovaTech</h2>
-        <p data-i18n="team.description">Somos estudiantes de Ingeniería de Software de la UPC que desarrollamos TerraTech para acercar la información del suelo a la experiencia del agricultor.</p>
+        <h2 id="team-title" data-i18n="team.title">The NovaTech team</h2>
+        <p data-i18n="team.description">We are Software Engineering students at UPC building TerraTech to bring soil information closer to the farmer's experience.</p>
       </div>
       <ul class="team-grid">
-          <li class="team-member"><img src="public/images/team/bryan.webp" alt="" width="360" height="360" loading="lazy"><h3>Bryan Eduardo Barba Estrada</h3><p data-i18n="team.bryan" class="team-role">Requisitos y validación</p></li>
-          <li class="team-member"><img src="public/images/team/fitzgerald.webp" alt="" width="360" height="360" loading="lazy"><h3>Rúbens Fitzgerald Bendezú Navarro</h3><p data-i18n="team.fitzgerald" class="team-role">Arquitectura de software</p></li>
-          <li class="team-member team-member-james"><img src="public/images/team/james.webp" alt="" width="360" height="360" loading="lazy"><h3>James Caleb Delgado Perez</h3><p data-i18n="team.james" class="team-role">Presentación y documentación</p></li>
-          <li class="team-member"><img src="public/images/team/angel.webp" alt="" width="360" height="360" loading="lazy"><h3>Angel Jose Pariona Chacca</h3><p data-i18n="team.angel" class="team-role">Investigación y diseño móvil</p></li>
-          <li class="team-member"><img src="public/images/team/jorge.webp" alt="" width="360" height="360" loading="lazy"><h3>Jorge Manuel Retuerto Rodriguez</h3><p data-i18n="team.jorge" class="team-role">Desarrollo de backend</p></li>
+          <li class="team-member"><img src="public/images/team/bryan.webp" alt="" width="360" height="360" loading="lazy"><h3>Bryan Eduardo Barba Estrada</h3><p data-i18n="team.bryan" class="team-role">Requirements and validation</p></li>
+          <li class="team-member"><img src="public/images/team/fitzgerald.webp" alt="" width="360" height="360" loading="lazy"><h3>Rúbens Fitzgerald Bendezú Navarro</h3><p data-i18n="team.fitzgerald" class="team-role">Software architecture</p></li>
+          <li class="team-member team-member-james"><img src="public/images/team/james.webp" alt="" width="360" height="360" loading="lazy"><h3>James Caleb Delgado Perez</h3><p data-i18n="team.james" class="team-role">Project presentation and documentation</p></li>
+          <li class="team-member"><img src="public/images/team/angel.webp" alt="" width="360" height="360" loading="lazy"><h3>Angel Jose Pariona Chacca</h3><p data-i18n="team.angel" class="team-role">Research and mobile design</p></li>
+          <li class="team-member"><img src="public/images/team/jorge.webp" alt="" width="360" height="360" loading="lazy"><h3>Jorge Manuel Retuerto Rodriguez</h3><p data-i18n="team.jorge" class="team-role">Backend development</p></li>
       </ul>
     </div>
   </section>
 
   <section class="section faq" id="preguntas" aria-labelledby="faq-title">
     <div class="container faq-layout">
-      <h2 id="faq-title" data-i18n="faq.title">Preguntas frecuentes</h2>
+      <h2 id="faq-title" data-i18n="faq.title">Frequently asked questions</h2>
       <div class="faq-list">
-          <details><summary><span data-i18n="faq.q1">¿Necesito internet para usar la app?</span></summary><p data-i18n="faq.a1">Para actualizar las mediciones y para registrar o editar datos, sí. Sin conexión puedes consultar las parcelas, sensores y mediciones que ya descargaste, y la app te indica cuándo se actualizaron.</p></details>
-          <details><summary><span data-i18n="faq.q2">¿Qué mide el sensor?</span></summary><p data-i18n="faq.a2">La humedad del suelo en porcentaje, la temperatura en grados Celsius y los niveles de nitrógeno, fósforo y potasio en ppm.</p></details>
-          <details><summary><span data-i18n="faq.q3">¿En qué dispositivos funciona?</span></summary><p data-i18n="faq.a3">TerraTech funciona como una app para teléfonos Android.</p></details>
-          <details><summary><span data-i18n="faq.q5">¿TerraTech reemplaza a un agrónomo?</span></summary><p data-i18n="faq.a5">No. La información sirve de apoyo para tus decisiones y no sustituye la evaluación de un profesional agrónomo.</p></details>
-          <details><summary><span data-i18n="faq.q6">¿Cómo empiezo a usar TerraTech con mis sensores?</span></summary><p data-i18n="faq.a6">En la app Android asocias cada sensor a su parcela usando su código. Si necesitas consultar compatibilidad o puesta en marcha para tu campo u organización, escríbenos por WhatsApp desde el botón flotante o el enlace del pie.</p></details>
+          <details><summary><span data-i18n="faq.q1">Do I need internet to use the app?</span></summary><p data-i18n="faq.a1">To update readings and to register or edit data, yes. Offline you can view the plots, sensors and readings you already downloaded, and the app shows when they were updated.</p></details>
+          <details><summary><span data-i18n="faq.q2">What does the sensor measure?</span></summary><p data-i18n="faq.a2">Soil moisture as a percentage, temperature in degrees Celsius, and nitrogen, phosphorus and potassium levels in ppm.</p></details>
+          <details><summary><span data-i18n="faq.q3">Which devices does it work on?</span></summary><p data-i18n="faq.a3">TerraTech works as an app for Android phones.</p></details>
+          <details><summary><span data-i18n="faq.q5">Does TerraTech replace an agronomist?</span></summary><p data-i18n="faq.a5">No. The information supports your decisions and does not replace assessment by an agronomy professional.</p></details>
+          <details><summary><span data-i18n="faq.q6">How do I start using TerraTech with my sensors?</span></summary><p data-i18n="faq.a6">In the Android app you link each sensor to its plot using its code. To ask about compatibility or getting started for your farm or organization, message us on WhatsApp via the floating button or the footer link.</p></details>
       </div>
     </div>
   </section>
 
 </main>
-<aside aria-label="Contacto directo" data-i18n-aria-label="whatsapp.region"><a class="whatsapp-fab" href="https://wa.me/51922476385?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20TerraTech." target="_blank" rel="noopener noreferrer" aria-label="Conversemos por WhatsApp" data-i18n-aria-label="whatsapp.aria"><svg class="icon icon-solid" aria-hidden="true" focusable="false"><use href="#icon-whatsapp"></use></svg><span class="whatsapp-fab-label" data-i18n="whatsapp.label">Conversemos</span></a></aside>
+<aside aria-label="Direct contact" data-i18n-aria-label="whatsapp.region"><a class="whatsapp-fab" href="https://wa.me/51922476385?text=Hi%2C%20I%27d%20like%20more%20information%20about%20TerraTech." target="_blank" rel="noopener noreferrer" aria-label="Let&#x27;s talk on WhatsApp" data-i18n-aria-label="whatsapp.aria"><svg class="icon icon-solid" aria-hidden="true" focusable="false"><use href="#icon-whatsapp"></use></svg><span class="whatsapp-fab-label" data-i18n="whatsapp.label">Let's talk</span></a></aside>
 <footer class="site-footer">
   <div class="container">
     <div class="footer-top">
-      <div class="footer-brand"><a class="brand" href="#inicio"><svg class="brand-mark" aria-hidden="true" focusable="false"><use href="#icon-leaf"></use></svg><span>TerraTech</span></a><p data-i18n="footer.description">Tecnología agrícola para consultar tu suelo, tus parcelas y sus mediciones.</p></div>
-      <div class="footer-links"><h3 data-i18n="footer.links">Explora TerraTech</h3><nav aria-label="Explora TerraTech" data-i18n-aria-label="footer.links"><a href="#sensores" data-i18n="nav.sensors">Sensores</a>
-<a href="#como-funciona" data-i18n="nav.how">Cómo funciona</a>
-<a href="#funciones" data-i18n="nav.features">Funciones</a>
-<a href="#producto" data-i18n="nav.product">Sobre el producto</a>
-<a href="#equipo" data-i18n="nav.team">Equipo</a>
-<a href="#preguntas" data-i18n="nav.faq">Preguntas</a>
-<a class="footer-whatsapp" href="https://wa.me/51922476385?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20TerraTech." target="_blank" rel="noopener noreferrer" data-i18n="cta.whatsapp">Escríbenos por WhatsApp</a></nav></div>
-      <div class="footer-project"><h3 data-i18n="footer.project">El proyecto</h3><button class="terms-trigger" type="button" data-open-terms data-i18n="footer.terms">Términos y condiciones</button><a class="terms-pdf-link" href="public/docs/terratech-terminos-y-condiciones.pdf" target="_blank" rel="noopener noreferrer" data-i18n="footer.termsPdf">Términos y condiciones (PDF)</a><p data-i18n="footer.developed">Desarrollado por NovaTech.</p></div>
+      <div class="footer-brand"><a class="brand" href="#inicio"><svg class="brand-mark" aria-hidden="true" focusable="false"><use href="#icon-leaf"></use></svg><span>TerraTech</span></a><p data-i18n="footer.description">Agricultural technology to view your soil, your plots and their readings.</p></div>
+      <div class="footer-links"><h3 data-i18n="footer.links">Explore TerraTech</h3><nav aria-label="Explore TerraTech" data-i18n-aria-label="footer.links"><a href="#sensores" data-i18n="nav.sensors">Sensors</a>
+<a href="#como-funciona" data-i18n="nav.how">How it works</a>
+<a href="#funciones" data-i18n="nav.features">Features</a>
+<a href="#producto" data-i18n="nav.product">About the product</a>
+<a href="#equipo" data-i18n="nav.team">Team</a>
+<a href="#preguntas" data-i18n="nav.faq">FAQ</a>
+<a class="footer-whatsapp" href="https://wa.me/51922476385?text=Hi%2C%20I%27d%20like%20more%20information%20about%20TerraTech." target="_blank" rel="noopener noreferrer" data-i18n="cta.whatsapp">Message us on WhatsApp</a></nav></div>
+      <div class="footer-project"><h3 data-i18n="footer.project">The project</h3><button class="terms-trigger" type="button" data-open-terms data-i18n="footer.terms">Terms and conditions</button><a class="terms-pdf-link" href="public/docs/terratech-terminos-y-condiciones.pdf" target="_blank" rel="noopener noreferrer" data-i18n="footer.termsPdf">Terms and conditions (PDF)</a><p data-i18n="footer.developed">Developed by NovaTech.</p></div>
     </div>
-    <div class="footer-bottom"><p>© 2026 TerraTech.</p><a href="https://unsplash.com/photos/RUj5b4YXaHE" target="_blank" rel="noopener noreferrer" data-i18n="footer.photo">Fotografía aérea: Jean Wimmerlin / Unsplash.</a></div>
+    <div class="footer-bottom"><p>© 2026 TerraTech.</p><a href="https://unsplash.com/photos/RUj5b4YXaHE" target="_blank" rel="noopener noreferrer" data-i18n="footer.photo">Aerial photograph: Jean Wimmerlin / Unsplash.</a></div>
   </div>
 </footer>
 <dialog class="terms-dialog" id="terms-modal" aria-labelledby="terms-title" aria-describedby="terms-notice" tabindex="-1">
   <div class="terms-header">
-    <h2 id="terms-title" data-i18n="terms.title">Términos y condiciones</h2>
+    <h2 id="terms-title" data-i18n="terms.title">Terms and conditions</h2>
     <div class="terms-actions">
-      <a class="button button-secondary" href="public/docs/terratech-terminos-y-condiciones.pdf" target="_blank" rel="noopener noreferrer" data-i18n="terms.downloadPdf">Descargar PDF</a>
-      <button class="button button-secondary" type="button" data-close-terms data-i18n="terms.close" data-i18n-aria-label="terms.close" aria-label="Cerrar">Cerrar</button>
+      <a class="button button-secondary" href="public/docs/terratech-terminos-y-condiciones.pdf" target="_blank" rel="noopener noreferrer" data-i18n="terms.downloadPdf">Download PDF</a>
+      <button class="button button-secondary" type="button" data-close-terms data-i18n="terms.close" data-i18n-aria-label="terms.close" aria-label="Close">Close</button>
     </div>
   </div>
-  <p id="terms-notice" class="terms-notice" data-i18n="terms.notice">Borrador de condiciones de uso para la versión informativa de TerraTech.</p>
-  <p class="terms-updated" data-i18n="terms.updated">Última actualización: 10 de noviembre de 2026</p>
+  <p id="terms-notice" class="terms-notice" data-i18n="terms.notice">Draft terms of use for the informational version of TerraTech.</p>
+  <p class="terms-updated" data-i18n="terms.updated">Last updated: November 10, 2026</p>
   <div class="terms-body">
-      <section><h3 data-i18n="terms.body.1.title">Objeto y aceptación de las condiciones</h3><p data-i18n="terms.body.1.text">Estas condiciones describen el uso del sitio web informativo de TerraTech, desarrollado por NovaTech. Al utilizarlo, se espera que respetes las reglas de uso aquí indicadas. Visitar la página no constituye una contratación ni genera una obligación de pago.</p></section>
-      <section><h3 data-i18n="terms.body.2.title">Descripción del servicio</h3><p data-i18n="terms.body.2.text">TerraTech presenta una solución para gestionar parcelas, delimitar terrenos en el mapa, consultar humedad, temperatura y nutrientes del suelo, revisar el histórico de humedad y acceder a información previamente descargada. Las capturas muestran ejemplos de la aplicación. Esta página no conecta sensores ni consulta mediciones reales del visitante.</p></section>
-      <section><h3 data-i18n="terms.body.3.title">Registro y uso de la cuenta</h3><p data-i18n="terms.body.3.text">La landing no permite crear cuentas ni iniciar sesión. Si utilizas la aplicación TerraTech, debes proporcionar información veraz, mantener tus credenciales protegidas y utilizar únicamente cuentas, parcelas y dispositivos sobre los que tengas autorización. Las condiciones específicas de la aplicación deberán comunicarse antes de su uso.</p></section>
-      <section><h3 data-i18n="terms.body.4.title">Uso del contenido y conducta aceptable</h3><p data-i18n="terms.body.4.text">Puedes consultar el contenido para conocer TerraTech y evaluar sus funcionalidades. No debes intentar acceder sin autorización a sistemas o datos de terceros, interferir con el funcionamiento del sitio, introducir contenido malicioso ni utilizar la marca para suplantar al equipo responsable.</p></section>
-      <section><h3 data-i18n="terms.body.5.title">Propiedad intelectual</h3><p data-i18n="terms.body.5.text">Los textos, diseños, marcas, fotografías y recursos del sitio pertenecen a sus respectivos titulares o se utilizan conforme a sus licencias. Consultar la página no transfiere derechos sobre estos materiales. Cualquier reutilización debe respetar las licencias aplicables y los créditos de los recursos de terceros.</p></section>
-      <section><h3 data-i18n="terms.body.6.title">Privacidad y tratamiento de datos</h3><p data-i18n="terms.body.6.text">Esta página no solicita ni recopila datos personales. Solo se guarda la preferencia de idioma en el navegador. El botón flotante abre WhatsApp, un servicio externo con su propia política de privacidad, al igual que los demás enlaces externos.</p></section>
-      <section><h3 data-i18n="terms.body.7.title">Limitación de responsabilidad</h3><p data-i18n="terms.body.7.text">La información de TerraTech sirve como apoyo y no sustituye la evaluación de un profesional agrónomo ni garantiza resultados de producción. Las mediciones pueden variar según el sensor, su instalación y la fecha de actualización; los datos descargados pueden estar desactualizados. Comprueba su vigencia antes de tomar decisiones. Estas condiciones no limitan los derechos que la normativa aplicable reconozca al usuario.</p></section>
-      <section><h3 data-i18n="terms.body.8.title">Cambios a las condiciones</h3><p data-i18n="terms.body.8.text">El contenido del sitio y estas condiciones podrán actualizarse para reflejar cambios en el producto. La fecha de última actualización se mostrará en este documento.</p></section>
-      <section><h3 data-i18n="terms.body.9.title">Contacto</h3><p data-i18n="terms.body.9.text">Puedes escribirnos por WhatsApp mediante el botón flotante o el enlace del pie de página para resolver dudas sobre TerraTech.</p></section>
+      <section><h3 data-i18n="terms.body.1.title">Purpose and acceptance of the terms</h3><p data-i18n="terms.body.1.text">These terms describe the use of the TerraTech informational website, developed by NovaTech. When using it, you are expected to follow the rules stated here. Visiting the page does not constitute a purchase or create a payment obligation.</p></section>
+      <section><h3 data-i18n="terms.body.2.title">Service description</h3><p data-i18n="terms.body.2.text">TerraTech presents a solution for managing plots, mapping boundaries, viewing soil moisture, temperature and nutrients, reviewing moisture history and accessing previously downloaded information. Screenshots show examples of the application. This page does not connect sensors or retrieve actual readings for visitors.</p></section>
+      <section><h3 data-i18n="terms.body.3.title">Account registration and use</h3><p data-i18n="terms.body.3.text">The landing page does not provide account registration or sign-in. If you use the TerraTech application, you should provide accurate information, protect your credentials, and use only accounts, plots and devices you are authorized to access. Application-specific terms must be communicated before use.</p></section>
+      <section><h3 data-i18n="terms.body.4.title">Content use and acceptable conduct</h3><p data-i18n="terms.body.4.text">You may view the content to learn about TerraTech and evaluate its features. You must not attempt unauthorized access to systems or third-party data, interfere with the website, introduce malicious content, or use the brand to impersonate the team responsible for the project.</p></section>
+      <section><h3 data-i18n="terms.body.5.title">Intellectual property</h3><p data-i18n="terms.body.5.text">Text, designs, brands, photographs and other website resources belong to their respective owners or are used under their applicable licenses. Viewing the page does not transfer rights to these materials. Any reuse must respect applicable licenses and credits for third-party resources.</p></section>
+      <section><h3 data-i18n="terms.body.6.title">Privacy and data processing</h3><p data-i18n="terms.body.6.text">This page does not request or collect personal data. Only the language preference is saved in your browser. The floating button opens WhatsApp, an external service with its own privacy policy, as is the case for the other external links.</p></section>
+      <section><h3 data-i18n="terms.body.7.title">Limitation of liability</h3><p data-i18n="terms.body.7.text">TerraTech information provides support and does not replace assessment by an agronomy professional or guarantee production outcomes. Readings may vary depending on the sensor, installation and update date; downloaded data may be outdated. Check its freshness before making decisions. These terms do not restrict rights granted to users by applicable law.</p></section>
+      <section><h3 data-i18n="terms.body.8.title">Changes to the terms</h3><p data-i18n="terms.body.8.text">The website content and these terms may be updated to reflect product changes. The last updated date will appear in this document.</p></section>
+      <section><h3 data-i18n="terms.body.9.title">Contact</h3><p data-i18n="terms.body.9.text">You can message us on WhatsApp through the floating button or the footer link for questions about TerraTech.</p></section>
   </div>
 </dialog>
 </body>

@@ -2,7 +2,7 @@
 
 // Dictionaries are loaded once; visitor-facing copy lives only in public/i18n/.
 const i18n = (() => {
-  let language = "es";
+  let language = "en";
   let dictionaries = null;
   const controls = [...document.querySelectorAll("[data-lang]")];
   controls.forEach(button => { button.disabled = true; });
@@ -33,6 +33,11 @@ const i18n = (() => {
   document.querySelectorAll("[data-lang]").forEach(button => {
     button.setAttribute("aria-pressed", String(button.dataset.lang === language));
   });
+  const whatsappMessage = t("whatsapp.message");
+  if (whatsappMessage) document.querySelectorAll('a[href^="https://wa.me/"]').forEach(link => {
+    const url = new URL(link.href);
+    link.href = url.origin + url.pathname + "?text=" + encodeURIComponent(whatsappMessage);
+  });
 
     if (persist) {
       try { localStorage.setItem("terratech-language", language); } catch { /* Storage is optional. */ }
@@ -43,7 +48,7 @@ const i18n = (() => {
   const ready = (async () => {
     try {
       const entries = await Promise.all(["es", "en"].map(async lang => {
-        const response = await fetch("public/i18n/" + lang + ".json?v=2");
+        const response = await fetch("public/i18n/" + lang + ".json?v=3");
         if (!response.ok) throw new Error("Unable to load " + lang + " translations");
         const data = await response.json();
         if (!data || typeof data !== "object" || Array.isArray(data) ||
@@ -58,11 +63,11 @@ const i18n = (() => {
         throw new Error("Translation keys do not match");
       }
       dictionaries = loaded;
-      let initialLanguage = "es";
+      let initialLanguage = "en";
       try {
         const stored = localStorage.getItem("terratech-language");
         if (stored === "es" || stored === "en") initialLanguage = stored;
-      } catch { /* Use Spanish when storage is unavailable. */ }
+      } catch { /* Use English when storage is unavailable. */ }
       setLanguage(initialLanguage);
       document.querySelectorAll("[data-lang]").forEach(button => {
         button.addEventListener("click", () => setLanguage(button.dataset.lang, true));
@@ -70,7 +75,7 @@ const i18n = (() => {
       controls.forEach(button => { button.disabled = false; });
       return true;
     } catch (error) {
-      console.warn("[i18n] Translations unavailable. Keeping the original Spanish page.", error);
+      console.warn("[i18n] Translations unavailable. Keeping the original English page.", error);
       return false;
     }
   })();
