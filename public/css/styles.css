@@ -250,6 +250,7 @@ ul, ol { padding: 0; margin: 0; list-style: none; }
 .team-member-james img { filter: brightness(1.16) contrast(1.03); }
 .team-member h3 { margin-top: 16px; font-size: var(--text-base); }
 .team-role { margin-top: 4px; font-size: var(--text-sm); color: var(--color-muted); }
+.team-video { max-width: 760px; margin: clamp(40px, 6vw, 64px) auto 0; text-align: center; }
 
 /* FAQ */
 .faq { background: var(--color-mist); }
