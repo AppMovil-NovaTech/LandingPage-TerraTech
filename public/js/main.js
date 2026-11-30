@@ -123,7 +123,7 @@ function extractYouTubeId(rawSrc) {
 document.querySelectorAll("[data-video-facade]").forEach(facade => {
   const trigger = facade.querySelector(".video-trigger");
   const videoId = extractYouTubeId(facade.dataset.videoSrc);
-  const externalLink = facade.closest(".product")?.querySelector("[data-video-external]");
+  const externalLink = facade.closest("section")?.querySelector("[data-video-external]");
   if (!trigger || !videoId) return;
   const encodedId = encodeURIComponent(videoId);
   if (externalLink) externalLink.href = `https://www.youtube.com/watch?v=${encodedId}`;
